@@ -773,7 +773,7 @@ export default function Forside() {
       </section>
 
       <footer className="overflow-hidden border-t border-black/5">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-sm text-[#17201a]/65 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 pb-[max(2rem,env(safe-area-inset-bottom))] pt-8 text-sm text-[#17201a]/65 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <Logo />
           <nav className="flex flex-wrap gap-x-6 gap-y-2">
             <Link href={appHref}>{appLabel}</Link>
@@ -784,11 +784,11 @@ export default function Forside() {
           </nav>
           <p>© {new Date().getFullYear()} Ukepenger.no</p>
         </div>
-        {/* Stort ordmerke nederst. Hele ordet vises (et avkuttet ord så ut som en
-            feil på iPhone), med luft over Safari-menyen. */}
+        {/* Stort ordmerke nederst, bare på store skjermer (på mobil ble det for
+            stort og så rart ut over Safari-menyen). */}
         <p
           aria-hidden
-          className="font-num select-none pb-[max(1.5rem,env(safe-area-inset-bottom))] text-center text-[19vw] font-bold leading-[0.9] tracking-[-0.07em] text-primary/15 xl:text-[15rem]"
+          className="font-num hidden select-none pb-6 text-center text-[19vw] font-bold leading-[0.9] tracking-[-0.07em] text-primary/15 md:block xl:text-[15rem]"
         >
           ukepenger
         </p>
