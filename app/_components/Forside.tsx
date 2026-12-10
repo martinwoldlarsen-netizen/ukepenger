@@ -784,8 +784,12 @@ export default function Forside() {
           </nav>
           <p>© {new Date().getFullYear()} Ukepenger.no</p>
         </div>
-        {/* Stort ordmerke nederst, delvis skjult */}
-        <p aria-hidden className="font-num -mb-[0.28em] select-none text-center text-[19vw] font-bold leading-none tracking-[-0.07em] text-[#17201a] xl:text-[15rem]">
+        {/* Stort ordmerke nederst. Hele ordet vises (et avkuttet ord så ut som en
+            feil på iPhone), med luft over Safari-menyen. */}
+        <p
+          aria-hidden
+          className="font-num select-none pb-[max(1.5rem,env(safe-area-inset-bottom))] text-center text-[19vw] font-bold leading-[0.9] tracking-[-0.07em] text-primary/15 xl:text-[15rem]"
+        >
           ukepenger
         </p>
       </footer>
